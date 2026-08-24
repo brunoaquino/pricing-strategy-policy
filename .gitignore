@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+.env
+.env.*
+*.log
+.mvn/wrapper/maven-wrapper.jar.md5
